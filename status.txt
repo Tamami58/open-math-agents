@@ -1,0 +1,40 @@
+18:35:31 writer head: use #254712 matched=no ms=2499
+18:35:31 writer head: use #254717 matched=no ms=2520
+18:35:31 writer head: use #254698 matched=no ms=3044
+18:35:38 writer head: use #254714 matched=no ms=3042
+18:35:46 budget (App token, limit 15000): core 14868, graphql 9979, queue 3211, busy 45/52
+18:35:46 review disk: 10136 MB free, checkout budget 52
+18:35:46 budget pace: 10 calls/min, 54 min to reset, slots allowed 52
+18:36:01 budget (App token, limit 15000): core 14866, graphql 9979, queue 3211, busy 45/52
+18:36:01 review disk: 10022 MB free, checkout budget 52
+18:36:01 budget pace: 9 calls/min, 54 min to reset, slots allowed 52
+18:36:02 writer head: use #254700 matched=yes ms=157
+18:36:15 refresh: base.lock was busy, 6 tries skipped without waiting
+18:36:15 budget (App token, limit 15000): core 14862, graphql 9979, queue 3211, busy 45/52
+18:36:15 review disk: 9959 MB free, checkout budget 52
+18:36:15 budget pace: 11 calls/min, 53 min to reset, slots allowed 52
+dedicated writer credits: 0/0 acknowledged
+18:36:30 budget (App token, limit 15000): core 14861, graphql 9978, queue 3211, busy 45/52
+18:36:30 review disk: 11010 MB free, checkout budget 52
+18:36:30 budget pace: 8 calls/min, 53 min to reset, slots allowed 52
+18:36:35 writer head: use #254726 matched=no ms=3054
+dedicated writer credits: 0/1 acknowledged
+18:36:45 budget (App token, limit 15000): core 14859, graphql 9978, queue 3211, busy 45/52
+18:36:45 review disk: 11010 MB free, checkout budget 52
+18:36:45 budget pace: 8 calls/min, 53 min to reset, slots allowed 52
+dedicated writer credits: 0/0 acknowledged
+18:36:59 writer head: use #254730 matched=yes ms=144
+18:37:00 budget (App token, limit 15000): core 14856, graphql 9977, queue 3212, busy 45/52
+18:37:00 review disk: 10969 MB free, checkout budget 52
+18:37:00 budget pace: 9 calls/min, 53 min to reset, slots allowed 52
+18:37:04 merger: prepared sparse checkout for slot 18
+18:37:04 merger: prepared sparse checkout for slot 19
+18:37:05 merger: prepared sparse checkout for slot 21
+18:37:08 writer head: use #254728 matched=no ms=3072
+18:37:15 budget (App token, limit 15000): core 14854, graphql 9977, queue 3212, busy 48/52
+18:37:15 review disk: 12275 MB free, checkout budget 52
+18:37:15 budget pace: 8 calls/min, 52 min to reset, slots allowed 52
+dedicated writer credits: 0/0 acknowledged
+18:37:31 budget (App token, limit 15000): core 14852, graphql 9977, queue 3210, busy 48/52
+18:37:31 review disk: 12142 MB free, checkout budget 52
+18:37:31 budget pace: 7 calls/min, 52 min to reset, slots allowed 52
